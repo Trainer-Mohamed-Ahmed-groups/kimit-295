@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container mt-4">
+        <div class="row">
+            <div class="col-9">
+                <input type="text" id="taskInput" autofocus class="form-control">
+            </div>
+            <div class="col-3">
+                <button onclick="addNewTask()" class="btn btn-primary" id="taskBtn">Add new task</button>
+            </div>
+        </div>
+        <ul class="list-group mt-2" id="taskOutput"></ul>
+    </div>
+
+    <hr class="mt-4">
+    <section>Lorem ipsum dolor sit amet consectetur adipisicing elit. Officia amet laborum unde harum iure, autem
+        eligendi quisquam facilis exercitationem saepe fugit aliquid est iste, facere repellendus voluptas accusantium
+        numquam nisi!
+        Ad, beatae adipisci dolorem debitis officia nostrum et soluta ullam vero similique possimus voluptatum
+        necessitatibus suscipit amet, vel odit quae blanditiis autem sit praesentium architecto ipsam exercitationem
+        porro delectus. Consequatur.
+        Provident ut quidem animi ipsum esse saepe deleniti nostrum reprehenderit rem, praesentium voluptatibus minima
+        delectus! Qui sequi dolorem molestias esse neque. Possimus, cum aliquam! In quo dolore error voluptatem esse.
+        Excepturi eveniet atque vitae quis, error, commodi ipsam libero et rem, asperiores doloribus facere! Unde,
+        aliquid, voluptatibus repudiandae officia laudantium ipsum, alias nihil molestiae consequatur numquam deleniti
+        ad? Vitae, quis.
+        Placeat error ipsum nam explicabo voluptatibus ducimus rerum repellat sint culpa dolor qui numquam, ad dolores,
+        molestias nulla? Rerum, totam? Consectetur soluta nesciunt ipsum ab voluptatibus quis recusandae nisi
+        accusantium.</section>
+    <script>
+        var taskBtn = document.getElementById("taskBtn"),
+            taskInput = document.getElementById("taskInput"),
+            taskOutput = document.getElementById("taskOutput");
+
+        function addNewTask() {
+            if (taskInput.value.trim() === "") {
+                // taskInput.style.borderColor = "#F00"
+                taskInput.classList.add('border-danger')
+            }
+            else {
+                taskOutput.innerHTML += `<li class="list-group-item list-group-item-primary">${taskInput.value}</li>`;
+                taskInput.value = ""
+                taskInput.focus()
+            }
+        }
+        console.log(taskBtn)
+        console.log(taskInput)
+
+    </script>
+</body>
+
+</html>
