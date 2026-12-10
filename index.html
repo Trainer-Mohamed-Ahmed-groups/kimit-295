@@ -5,47 +5,24 @@
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        div {
+            width: 200px;
+            height: 100px;
+            border: 1px solid black;
+        }
+    </style>
     <title>Document</title>
 </head>
 
 <body>
 
-    <div id="testId">test 1
-        <span>I am span</span>
-    </div>
-    <section id="mySection" class="bg-danger fw-bold">
-        <div class="testClass"><span>test 3</span></div>
-        <footer>
-            <div class="testClass">test 2</div>
-        </footer>
-        <!-- My comment -->
-    </section>
-    <div>test 4</div>
 
-    <input type="text" name="username">
-
-    <button onclick="showWindow()">Click me</button>
-
-    <img src="" alt="">
-    <img src="" alt="">
-    <img src="" alt="">
-    <img src="" alt="">
-    <img src="" alt="">
-
-    <form action=""></form>
-    <form action=""></form>
-    <form action=""></form>
-    <form action=""></form>
+    <button id="myBtn" class="btn btn-primary">click me</button>
+    <div onmousemove="myFunction(event)" onmouseout="clearCoor()"></div>
 
 
-    <hr>
-    <ul class="list-group" id="myList">
-        <li class="list-group-item">An item</li>
-        <li class="list-group-item">A second item</li>
-        <li class="list-group-item">A third item</li>
-        <li class="list-group-item">A fourth item</li>
-        <li class="list-group-item">And a fifth one</li>
-    </ul>
+    <p id="demo"></p>
     <script src="./js/main.js"></script>
 </body>
 
