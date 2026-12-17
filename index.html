@@ -5,24 +5,22 @@
     <link rel="stylesheet" href="./css/bootstrap.min.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        div {
-            width: 200px;
-            height: 100px;
-            border: 1px solid black;
-        }
-    </style>
     <title>Document</title>
 </head>
 
 <body>
+    <div class="container mt-4">
+        <div id="output" class="row row-cols-4 g-3 justify-content-center">
+            <div class="col">
+                <div class="spinner-border" style="width: 3rem; height: 3rem;" role="status">
+                    <span class="visually-hidden">Loading…</span>
+                </div>
+            </div>
+        </div>
+    </div>
 
+    <button id="btn">Click me</button>
 
-    <button id="myBtn" class="btn btn-primary">click me</button>
-    <div onmousemove="myFunction(event)" onmouseout="clearCoor()"></div>
-
-
-    <p id="demo"></p>
     <script src="./js/main.js"></script>
 </body>
 
