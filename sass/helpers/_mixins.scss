@@ -1,0 +1,5 @@
+@mixin text-style($size:16px,$weight:"bold",$color:"black"){
+    font-size: $size;
+    font-weight: $weight;
+    color: $color;
+}

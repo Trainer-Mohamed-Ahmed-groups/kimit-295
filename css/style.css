@@ -1,66 +1,47 @@
-body {
-    height: 8000px;
+.container .btn {
+  font-weight: bold;
+  font-size: 10px;
+  font-weight: 400;
+  color: red;
 }
 
 .parent {
-    display: grid;
-    background-color: red;
-    /* grid-template-columns: calc(100% / 3) calc(100% / 3) calc(100% / 3); */
-    /* grid-template-columns: 25% 25% 25% 25%; */
-    grid-template-columns: repeat(4, 1fr);
-    /* grid-template-columns: 1fr 2fr 4fr; */
-    margin-bottom: 100px;
+  color: rgb(212, 212, 13);
+}
+.parent .child {
+  font-size: 2rem;
+  background: rgb(26, 26, 34);
+}
+.parent .child > span {
+  width: 10px;
+  height: 40px;
+  font-size: 16px;
+  font-weight: "bold";
+  color: "black";
+}
+.parent .child > span:hover {
+  font-size: 15px;
 }
 
-.child {
-    text-align: center;
-    height: 40px;
-    border: 2px solid #EEE;
-    line-height: 40px;
-    font-weight: bold;
-    background-color: blueviolet;
-    color: #FFF
+/* This CSS will print because %message-shared is extended. */
+.warning, .error, .success, .message {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
 }
 
-.child:nth-child(3) {
-    background-color: rgb(54, 255, 64);
-    /* grid-column-start: 1;
-    grid-column-end: 5;
-    grid-row-start: 2;
-    grid-row-end: 5 */
-    grid-column: 1 / 5;
-    grid-row: 2 / 3;
+.success {
+  border-color: green;
 }
 
-.grid-container {
-    display: grid;
-    grid-template-columns: 1fr 4fr;
-    grid-template-areas:
-        "myNav myNav"
-        "mySidebar myContent"
-        "mySidebar myFooter"
-
-    ;
+.error {
+  border-color: red;
 }
 
-
-nav {
-    background-color: #0F0;
-    grid-area: myNav;
+.warning {
+  border-color: yellow;
 }
 
-.sidebar {
-    background-color: #00F;
-    grid-area: mySidebar;
-}
+/* This is CSS comment */
 
-.content {
-    background-color: #deff26;
-    grid-area: myContent;
-    height: 400px;
-}
-
-footer {
-    background-color: #F00;
-    grid-area: myFooter
-}
+/*# sourceMappingURL=style.css.map */

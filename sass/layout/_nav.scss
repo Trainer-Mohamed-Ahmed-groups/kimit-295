@@ -1,0 +1,21 @@
+@use '../variables/variables' as *;
+@use '../helpers/mixins' as *;
+
+.parent {
+    color: $main-color;
+
+    .child {
+        font-size: 2rem;
+        background: rgb(26, 26, 34);
+
+        >span {
+            width: 10px;
+            height: 40px;
+            @include text-style;
+
+            &:hover {
+                font-size: 15px;
+            }
+        }
+    }
+}

@@ -1,0 +1,10 @@
+@use '../helpers/mixins' as *;
+
+.container {
+
+    .btn {
+        font-weight: bold;
+        @include text-style($size: 10px, $weight: 400, $color: red)
+    }
+
+}
