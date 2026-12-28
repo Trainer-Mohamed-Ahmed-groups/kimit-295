@@ -1,143 +1,86 @@
-var myJsObject = {
-    name: "Mohamed",
-    age: 25
-}
-console.log(myJsObject)
-console.log(JSON.stringify(myJsObject))
-
-var myJsonObject = `{
-    "name": "Mohamed",
-    "age": 25
-    }`
-
-console.log(myJsonObject)
-console.log(JSON.parse(myJsonObject))
-
-////////////////////////////////////////////////////////////////////////////////////////////
-
-var myRequest = new XMLHttpRequest()
-
-
-// XML => Extensible Markup Language
-// http => Hypertext Transfer Protocol
-
-var outputDiv = document.getElementById("output")
-
-console.log(outputDiv)
-myRequest.onreadystatechange = () => {
-    if (myRequest.readyState === 4 && myRequest.status === 200) {
-        outputDiv.innerHTML = ""
-        var data = JSON.parse(myRequest.responseText).data
-        console.log(data.data)
-        for (let index = 0; index < data.length; index++) {
-            const element = data[index];
-            // console.log(element)
-            outputDiv.innerHTML += `<div class="col">
-                                        <div class="card">
-                                            <div class="card-body">
-                                                ${element.name}
-                                            </div>
-                                        </div>
-                                    </div>`
-        }
-    }
-}
-
-myRequest.open("GET", "https://fakestoreapi.noksha.dev/api/users")
-
-myRequest.send()
-// This
-
-
-// fetch("https://fakestoreapi.noksha.dev/api/users")
-//     .then(res => res.json())
-//     .then(res => console.log(res))
-
-
-
-const myFn = e => console.log(this)
-const myFn2 = e => console.log(this)
-
-
-myFn()
-myFn2()
-
-
-
-let myBtn = document.querySelector("#btn")
-
-console.log(myBtn)
-
-
-myBtn.addEventListener("click", function () { console.log(this) })
-
-myBtn.addEventListener("click", () => console.log(this))
-
-
-const person = {
-    firstName: "John",
-    eyeColor: "blue",
-    lastName: "Doe",
-    age: 50,
+let testPerson = {
+  name: "Mohamed",
+  age: 25,
+  getAgeInDays: function () {
+    return this.age * 365;
+  },
 };
 
-// var personLast = person.lastName
-// var personAge = person.age
+console.log(testPerson);
+console.log(testPerson.getAgeInDays());
 
-var { firstName, lastName, age: personAge } = person
+/************************************************************************************* */
 
-console.log(firstName)
-console.log(personAge)
+// function Person(name, age) {
+//   this.name = name;
+//   this.age = age;
+// }
 
-
-
-const fruits = ["Banana", "Orange", "Apple", "Mango"];
-
-let [myBanana, , myApple] = fruits
-
-console.log(myBanana)
-console.log(myApple)
-
-
-const numbers = [23, 55, 21, 87, 56];
-
-console.log(Math.max(...numbers))
-
-
-
-const arr1 = [1, 2, 3];
-const arr2 = [4, 5, 6];
-const arr3 = [...arr1, ...arr2];
-
-console.log(arr3)
-
-
-for (ww of arr3) {
-    console.log(ww)
+class Person {
+  constructor(name, age, height) {
+    this.name = name;
+    this.age = age;
+    this.height = height;
+  }
 }
 
+let person1 = new Person("Mostafa", 25);
+let person2 = new Person("Ali", 50);
 
-function addition(...nums) {
-    let x = 0;
-    for (let num of nums) x += num;
+console.log(person1);
+console.log(person2);
 
-    return x
+class Doctor extends Person {
+  constructor(name, age, height, title) {
+    super(name, age, height);
+    this.title = title;
+  }
 }
 
-console.log(addition(1, 2, 3, 4, 5, 6, 7, 8, 9, 10))
+let myDoctor = new Doctor("Khaled", 40, 180, "Supervisor");
+
+console.log(myDoctor);
+
+String.prototype.showFullName = function (name) {
+  return "hello" + name;
+};
+
+console.log("".showFullName("Ahmed"));
+
+const person = {
+  firstName: "John",
+  lastName: "Doe",
+  language: "",
+  set lang(lang) {
+    this.language = lang;
+  },
+};
+
+// Set an object property using a setter:
+person.lang = "en";
 
 
-const letters = new Set(["a", "b", "c", "a"]);
-
-
-console.log(letters)
 
 
 
-const fruits2 = new Map([
-    [99, 500],
-    [{ test: 50 }, 300],
-    ["oranges", 200]
-]);
 
-console.log(fruits2)
+
+
+
+
+
+/********************************************* */
+
+const personTest2 = {
+  firstName: "John",
+  lastName: "Doe",
+  age: 50,
+  eyeColor: "blue"
+};
+
+let id = Symbol('id');
+personTest2[id] = 140353;
+
+
+console.log(personTest2[id])
+console.log(personTest2.id)

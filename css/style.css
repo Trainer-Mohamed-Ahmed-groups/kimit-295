@@ -1,0 +1,47 @@
+.container .btn {
+  font-weight: bold;
+  font-size: 10px;
+  font-weight: 400;
+  color: red;
+}
+
+.parent {
+  color: rgb(212, 212, 13);
+}
+.parent .child {
+  font-size: 2rem;
+  background: rgb(26, 26, 34);
+}
+.parent .child > span {
+  width: 10px;
+  height: 40px;
+  font-size: 16px;
+  font-weight: "bold";
+  color: "black";
+}
+.parent .child > span:hover {
+  font-size: 15px;
+}
+
+/* This CSS will print because %message-shared is extended. */
+.warning, .error, .success, .message {
+  border: 1px solid #ccc;
+  padding: 10px;
+  color: #333;
+}
+
+.success {
+  border-color: green;
+}
+
+.error {
+  border-color: red;
+}
+
+.warning {
+  border-color: yellow;
+}
+
+/* This is CSS comment */
+
+/*# sourceMappingURL=style.css.map */
